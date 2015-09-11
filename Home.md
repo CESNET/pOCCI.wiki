@@ -1,1 +1,1 @@
-[OCCI Compliance Tests Matrix](blob/master/doc/matrix.rst)
+[OCCI Compliance Tests Matrix](https://github.com/CESNET/pOCCI/blob/master/doc/matrix.rst)
